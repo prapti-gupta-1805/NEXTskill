@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+/* Chrome, Edge, Safari */
+
+::-webkit-scrollbar-track {
+  background: #333; /* dark grey background */
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #000; /* black scrollbar */
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #111; /* slightly lighter black on hover */
+}
+
+/* Firefox */
+html {
+  scrollbar-color: #000 #333; /* thumb (black) | track (dark grey) */
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  width: 100%;
+  overflow-x: hidden;
+  /* overflow-y: hidden; */
+  /* background-color: black; */
+  /* overflow: hidden; Prevents scrolling */
+}
+
+/* globals.css */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+}
+.audiowide-regular {
+  font-family: "Audiowide", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* *{
+  font-family: audiowide-regular;
+} */
+
+*:not(p) {
+  font-family: audiowide-regular;
+}
+
+
+/* Hide scrollbar but keep scrolling */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-hide {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;     /* Firefox */
+}
